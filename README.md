@@ -54,8 +54,8 @@ Configure the COM Port:
    - Select Auto-configure in __Variable Streamers__ tab
    - Select the correct COM port in source
    - Configuration files are stored as part of the project source files
-   - In Auto Configure Options, navigate to `pic18f47q10-curiosity-nano-qt7-mplab-mcc.X/mcc_generated_files/touch/datastreamer/` project folder and click select folder
-   - Update the Baud Rate to 38400 in COM Settings
+   - In Auto-configure Options, navigate to `pic18f47q10-curiosity-nano-qt7-mplab-mcc.X/mcc_generated_files/touch/datastreamer/` project folder and click select folder
+   - Update the Baud Rate to __38400__ in COM Settings
    - Start streaming for COM data
 
 For a more detailed procedure for Data Visualization, refer to [Visualize Touch Data Using MPLAB® Data Visualizer](https://onlinedocs.microchip.com/oxy/GUID-1B9D4635-2151-4E5D-9BFB-EE9E513397AC-en-US-13/GUID-8F2641B0-4039-483B-9BE6-5141EE667743.html).
