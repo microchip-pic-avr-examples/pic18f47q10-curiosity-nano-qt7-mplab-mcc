@@ -8,7 +8,7 @@
    </picture>
 </a>
 
-# Self-Capacitance Touch Sensors Example using QT7 Xplained Pro and PIC18F47Q10 Curiosity Nano Evaluation Kit
+# Self-Capacitance Touch Sensors Example Using QT7 Xplained Pro and PIC18F47Q10 Curiosity Nano Evaluation Kit
 
 This example showcases a self-capacitance touch application using the PIC18F47Q10 Curiosity Nano Evaluation Kit in combination with the QT7 Xplained Pro extension board. The project offers user feedback for touch events either through the on-board LEDs on the QT7 XPRO or by displaying data on a PC using MPLAB® Data Visualizer over USB.
 
@@ -36,7 +36,7 @@ This example showcases a self-capacitance touch application using the PIC18F47Q1
 
 ## Setup
 
-The Curiosity Nano Touch Adapter board features two Xplained Pro Extension Headers, supporting both Self- and Mutual-Capacitance Touch Extension Kits, along with two power configuration options and a header mount for the Nano Development board. The PIC18F47Q10 Curiosity Nano Evaluation Kit is mounted on the CNANO Touch Adapter. In this project, the PIC18F47Q10 Curiosity Nano Evaluation Kit along with the Curiosity Nano Touch Adapter serves as the circuit interface, connecting to the QT7 Xplained Pro board through extension header 1, as shown below.
+The Curiosity Nano Touch Adapter board features two Xplained Pro Extension Headers, supporting both Self- and Mutual-Capacitance Touch Extension Kits, along with two power configuration options and a header mount for the Nano Development board. The PIC18F47Q10 Curiosity Nano Evaluation Kit is mounted on the CNANO Touch Adapter. In this project, the PIC18F47Q10 Curiosity Nano Evaluation Kit along with the Curiosity Nano Touch Adapter serve as the circuit interface, connecting to the QT7 Xplained Pro board through extension header 1, as shown below.
 
 <br>![pic18f47q10_qt7](images/pic18f47q10_qt7.jpeg)<br>
 
@@ -51,7 +51,7 @@ Once the setup is ready, open the application project in IDE, build the project 
 ### Monitoring Touch Data in MPLAB® Data Visualizer
 
 Configure the COM Port:
-   - Select Autoconfigure in __Variable Streamers__ tab
+   - Select Auto-configure in __Variable Streamers__ tab
    - Select the correct COM port in source
    - Configuration files are stored as part of the project source files
    - In Auto Configure Options, navigate to `pic18f47q10-curiosity-nano-qt7-mplab-mcc.X/mcc_generated_files/touch/datastreamer/` project folder and click select folder
@@ -61,7 +61,7 @@ Configure the COM Port:
 For a more detailed procedure for Data Visualization, refer to [Visualize Touch Data Using MPLAB® Data Visualizer](https://onlinedocs.microchip.com/oxy/GUID-1B9D4635-2151-4E5D-9BFB-EE9E513397AC-en-US-13/GUID-8F2641B0-4039-483B-9BE6-5141EE667743.html).
 
 ### Known Issues
-- Button0 is not working as the pin assigned to is connected to CLKIN. 
+- Button0 is not working as the pin assigned to it is connected to CLKIN. 
 
 ## Summary
 
